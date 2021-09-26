@@ -29,4 +29,7 @@ var dsb = new Dsbmobile("<username>", "<password>", "<api-url>", "<token>");
 **Asynchronously** fetch your API token by your `username` and `password`. <br>
 <br>
 `.getTimetable()`: <br>
-**Asynchronusly** get your current [TimeTable]("https://github.com/Tch1b0/dsbmobile.js/wiki/TimeTable"), based on your credentials.
+**Asynchronusly** get your current [TimeTable](https://github.com/Tch1b0/dsbmobile.js/wiki/TimeTable), based on your credentials. <br>
+<br>
+`.getNewsPosts()`: <br>
+**Asynchronusly** get a [NewsPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPostCollection), based on your credentials
