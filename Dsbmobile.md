@@ -12,7 +12,7 @@ await dsb.fetchToken();
 ```
 <br>
 
-You can create a `Dsmobile` instance, with a certain API URL like this:
+You can create a `Dsmobile` instance with a certain API URL like this:
 ```js
 var dsb = new Dsbmobile("<username>", "<password>", "<api-url>")
 ```
