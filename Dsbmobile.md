@@ -1,4 +1,4 @@
-## Create a instance
+## Create an instance
 ```js
 var dsb = new Dsbmobile("<username>", "<password>");
 ```
