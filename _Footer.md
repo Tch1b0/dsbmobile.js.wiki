@@ -1,0 +1,1 @@
+For more technical info, you can read the docs [inside the code](https://github.com/Tch1b0/dsbmobile.js/tree/master/src)
