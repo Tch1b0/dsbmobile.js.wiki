@@ -1,0 +1,5 @@
+`WrongCredentials` is thrown if either your token or your username/password is wrong.
+<br><br>
+`MissingToken` is thrown if you try to fetch a resource when there is no token declared.
+<br><br>
+`Unknown Subject` is thrown if you try to get the full name of a Subject that isn't registered yet
