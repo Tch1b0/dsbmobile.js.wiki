@@ -10,4 +10,4 @@ For closer parameter/function explanation you can read the docs inside the proje
     * [NewsPost](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPost)
   * [DocumentPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/DocumentPostCollection)
     * [DocumentPost](https://github.com/Tch1b0/dsbmobile.js/wiki/DocumentPost)
-* [Errors](https://github.com/Tch1b0/dsbmobile.js/wiki/Error)
+* [Errors](https://github.com/Tch1b0/dsbmobile.js/wiki/Errors)
