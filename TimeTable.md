@@ -19,8 +19,8 @@ Get all Entries where `subject` matches (`subject` is the **short** form of the 
 `.findBySubjectLong(subject: string)` -> Array of [Entry](https://github.com/Tch1b0/dsbmobile.js/wiki/Entry) <br>
 Get all Entries where `subject` matches (`subject` is the **long** form of the subject, so for e.g. not _"E"_ but _"English"_)
 
-`.toJSON()` -> object
+`.toJSON()` -> object <br>
 Returns a `TimeTable` object as a `JSON` representation
 
-`.fromJSON(data: object)` -> TimeTable instance
+`.fromJSON(data: object)` -> TimeTable instance <br>
 Create a new TimeTable instance from the `JSON` data
