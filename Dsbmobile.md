@@ -25,20 +25,20 @@ var dsb = new Dsbmobile("<username>", "<password>", "<api-url>", "<token>");
 ```
 
 ## Methods
-`.fetchToken()` -> void <br>
+* `.fetchToken()` -> void <br>
 **Asynchronously** fetch your API token by your `username` and `password`. <br>
 <br>
-`.getTimetable()` -> [TimeTable](https://github.com/Tch1b0/dsbmobile.js/wiki/TimeTable) <br>
+* `.getTimetable()` -> [TimeTable](https://github.com/Tch1b0/dsbmobile.js/wiki/TimeTable) <br>
 **Asynchronusly** get your current [TimeTable](https://github.com/Tch1b0/dsbmobile.js/wiki/TimeTable), based on your credentials. <br>
 <br>
-`.getNewsPosts()` -> [NewsPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPostCollection) <br>
+* `.getNewsPosts()` -> [NewsPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPostCollection) <br>
 **Asynchronusly** get a [NewsPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPostCollection), based on your credentials <br>
 <br>
-`.getDocumentPosts()` -> [DocumentPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/DocumentPostCollection) <br>
+* `.getDocumentPosts()` -> [DocumentPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/DocumentPostCollection) <br>
 **Asynchronusly** get a [DocumentPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/DocumentPostCollection), based on your credentials <br>
 <br>
-`.toJSON()` -> object <br>
+* `.toJSON()` -> object <br>
 Returns the `Dsmobile` object as a `JSON` object. <br>
 <br>
-`.fromJSON(data: object)` -> Dsbmobile instance <br>
+* `.fromJSON(data: object)` -> Dsbmobile instance <br>
 Creates a new `Dsmobile` object from the `JSON` data
