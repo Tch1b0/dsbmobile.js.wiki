@@ -24,6 +24,14 @@ And with its token, so it doesn't have to be fetched:
 var dsb = new Dsbmobile("<username>", "<password>", "<api-url>", "<token>");
 ```
 
+## Attributes
+
+* `id`: string
+* `password`: string
+* `token`: string
+* `baseURL`: string
+* `respurceApiURL`: string
+
 ## Methods
 * `.fetchToken()` -> void <br>
 **Asynchronously** fetch your API token by your `username` and `password`. <br>
