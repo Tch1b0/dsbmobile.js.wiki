@@ -16,5 +16,5 @@ Get `NewsPost` that match the `detail`
 * `.toJSON()` -> object <br>
 Returns a `NewsPostCollection` object as a `JSON` representation
 
-* `.fromJSON(data: object)` -> NewsPostCollection instance
+* `.fromJSON(data: object)` -> NewsPostCollection instance <br>
 Create a new `NewsPostCollection` instance from the `JSON` data
