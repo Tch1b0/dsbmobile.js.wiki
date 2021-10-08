@@ -38,7 +38,7 @@ var dsb = new Dsbmobile("<username>", "<password>", "<api-url>", "<token>");
 **Asynchronusly** get a [DocumentPostCollection](https://github.com/Tch1b0/dsbmobile.js/wiki/DocumentPostCollection), based on your credentials <br>
 <br>
 `.toJSON()` -> object <br>
-Returns the Dsmobile object as a `JSON` object. <br>
+Returns the `Dsmobile` object as a `JSON` object. <br>
 <br>
 `.fromJSON(data: object)` -> Dsbmobile instance <br>
 Creates a new `Dsmobile` object from the `JSON` data
