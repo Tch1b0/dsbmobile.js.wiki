@@ -1,6 +1,3 @@
-## Create an instance
-To create a `TimeTable` instance **containing your current timetable**, you need to call the `.getTimetable()` function in your [Dsbmobile](https://github.com/Tch1b0/dsbmobile.js/wiki/Dsbmobile) instance
-
 ## Attributes
 
 * `entries`: Array of  [Entry](https://github.com/Tch1b0/dsbmobile.js/wiki/Entry)
