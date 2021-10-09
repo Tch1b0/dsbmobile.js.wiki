@@ -1,6 +1,6 @@
 ## Create an instance
 ```js
-var dsb = new Dsbmobile("<username>", "<password>");
+var dsb = new Dsbmobile("<id>", "<password>");
 ```
 ```
 -> <Dsbmobile instance>
@@ -14,14 +14,21 @@ await dsb.fetchToken();
 
 You can create a `Dsmobile` instance with a certain API URL like this:
 ```js
-var dsb = new Dsbmobile("<username>", "<password>", "<api-url>")
+var dsb = new Dsbmobile("<id>", "<password>", "<api-url>")
 ```
 
 <br>
 
 And with its token, so it doesn't have to be fetched:
 ```js
-var dsb = new Dsbmobile("<username>", "<password>", "<api-url>", "<token>");
+var dsb = new Dsbmobile("<id>", "<password>", "<api-url>", "<token>");
+```
+
+<br>
+
+You can also create a new `Dsbmobile` using a config:
+```js
+var dsb = new Dsbmobile({ id: "<id>", password: "<password>" })
 ```
 
 ## Attributes
