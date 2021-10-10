@@ -37,7 +37,7 @@ var dsb = new Dsbmobile({ id: "<id>", password: "<password>" })
 * `password`: string
 * `token`: string
 * `baseURL`: string
-* `respurceApiURL`: string
+* `respurceBaseURL`: string
 
 ## Methods
 * `.fetchToken()` -> void <br>
