@@ -1,6 +1,6 @@
 ## Attributes
 
-* `news`: Array of [NewsPost](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPost)
+* `posts`: Array of [NewsPost](https://github.com/Tch1b0/dsbmobile.js/wiki/NewsPost)
 
 ## Methods
 
