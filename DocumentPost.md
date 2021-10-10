@@ -4,7 +4,7 @@
 * `title`: string
 * `date`: Date
 * `url`: string
-* `previewUrl`: string
+* `previewURL`: string
 
 ## Methods
 
