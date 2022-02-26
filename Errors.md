@@ -5,3 +5,5 @@
 `Unknown Subject` is thrown if you try to get the full name of a Subject that isn't registered yet
 <br><br>
 `ServerError` is thrown if the API responds with a `500` status code
+<br><br>
+`UnknownFetchError` is thrown if something goes wrong with a request and no status code is sent back
