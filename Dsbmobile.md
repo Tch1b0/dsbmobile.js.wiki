@@ -5,6 +5,7 @@ var dsb = new Dsbmobile("<id>", "<password>");
 ```
 -> <Dsbmobile instance>
 ```
+**The statement below only counts for version 1.1.1 and lower** <br>
 After the Object is created, it **asynchronously** fetches its token. <br>
 But you are also able to **fetch it on your own**, so you don't have to trust it's fetched when you want to access it:
 ```js
