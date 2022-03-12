@@ -1,3 +1,8 @@
+**! OUTDATED !**
+
+**Go to [the new docs](https://tch1b0.github.io/dsbmobile.js/) instead**
+
+
 Welcome to the dsbmobile.js wiki!
 
 This Wiki aims on explaining how the wrapper works. <br>
